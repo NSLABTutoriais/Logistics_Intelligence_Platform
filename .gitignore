@@ -22,6 +22,7 @@ __pycache__/
 
 # MLflow - banco de dados e artefatos locais
 /mlruns/
+/notebooks/mlruns/
 
 # Resultados analiticos de Machine Learning
 /data/ml_results/

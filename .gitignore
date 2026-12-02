@@ -33,3 +33,13 @@ __pycache__/
 
 # Documentacao - PDFs locais nao versionados
 /docs/*.pdf
+
+# Artefatos locais de inferência
+/models/random_forest_d/model.pkl
+/models/random_forest_d/MLmodel
+/models/random_forest_d/conda.yaml
+/models/random_forest_d/python_env.yaml
+/models/random_forest_d/requirements.txt
+
+# Guia local de arquiteturas ML/MLOps
+/docs/NSLAB_Guia_Arquiteturas_ML_MLOps.docx

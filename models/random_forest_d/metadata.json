@@ -1,0 +1,25 @@
+{
+  "model_id": "m-4272a4f20ffa4b8c86d7acfc423f0ec2",
+  "run_id": "726bc94eb0704c3296a920a2c717df8e",
+  "experiment_id": 4,
+  "sha256": {
+    "conda.yaml": "0448ee77aecd35f4ed6bf9515d01b9b8fcd7bd31c37b63d983c60b3b31cd2a7c",
+    "MLmodel": "be2e643cd48c97a6625f8507515a1b70e30f1d207e499ceae23ea1caa070afee",
+    "model.pkl": "51e579aa3b667aa09e0b55bdee99a0dfcd416fa4c74e6102e62b375c032c7cf7",
+    "python_env.yaml": "6fc48f24435180b352296257b25645f58be630e9f3e92a5dd78bd42feed6a97c",
+    "requirements.txt": "eed8908aaa3d4980c55055dfcd96ff559adf7d3514e001ff1987d66383f916b5"
+  },
+  "features": [
+    "region_id",
+    "aoi_type",
+    "lng",
+    "lat",
+    "janela_min",
+    "aceite_ate_inicio_janela_min",
+    "aceite_ate_fim_janela_min",
+    "hora_aceite",
+    "hora_inicio_janela",
+    "hora_fim_janela",
+    "courier_id"
+  ]
+}

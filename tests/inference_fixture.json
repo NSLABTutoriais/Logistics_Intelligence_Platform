@@ -1,0 +1,25 @@
+{
+  "case": {
+    "region_id": 1,
+    "aoi_type": 1,
+    "courier_id": 100,
+    "lng": 121.4737,
+    "lat": 31.2304,
+    "accept_time": "2026-12-02T08:30:00",
+    "time_window_start": "2026-12-02T09:00:00",
+    "time_window_end": "2026-12-02T11:00:00"
+  },
+  "expected": {
+    "region_id": 1,
+    "aoi_type": 1,
+    "courier_id": 100,
+    "lng": 121.4737,
+    "lat": 31.2304,
+    "janela_min": 120.0,
+    "aceite_ate_inicio_janela_min": 30.0,
+    "aceite_ate_fim_janela_min": 150.0,
+    "hora_aceite": 8,
+    "hora_inicio_janela": 9,
+    "hora_fim_janela": 11
+  }
+}

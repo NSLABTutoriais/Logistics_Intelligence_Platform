@@ -1,0 +1,50 @@
+{
+  "model_id": "m-4272a4f20ffa4b8c86d7acfc423f0ec2",
+  "run_id": "726bc94eb0704c3296a920a2c717df8e",
+  "experiment_id": 4,
+  "conjunto": "validacao",
+  "arquivo": "data/ml_results/inferencia_shanghai/random_forest_d/validacao_consolidada_726bc94eb0704c3296a920a2c717df8e.parquet",
+  "sha256": "66651802493b035b78e9e38a13c5966c1a0163a07750d9f99d73a61c1b17caa2",
+  "colunas": [
+    "indice_silver",
+    "coleta_apos_limite",
+    "probabilidade_atraso"
+  ],
+  "n_observacoes": 213629,
+  "n_atrasos": 5448,
+  "average_precision": 0.36866864154722,
+  "fontes": {
+    "silver": {
+      "arquivo": "data/silver/pickup_shanghai_silver.parquet",
+      "sha256": "896f9dbc19d813959439e6d93677dd79f1b73a0e86e43986b0e6c13e50fffa30"
+    },
+    "contrato": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/validacao_reprodutibilidade/contrato_dados.json",
+      "sha256": "47b1fdb8d2bc1d7512159d7cb8c69a71cba612a6c76aea33949332ea61240240"
+    },
+    "particoes": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/validacao_reprodutibilidade/indices_particoes.parquet",
+      "sha256": "795c88debef3d05986d433e85d5fc4a324e779e22ed07b71a256afa4db6db631"
+    },
+    "predicoes": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/validacao_reprodutibilidade/previsoes_validacao_726bc94eb0704c3296a920a2c717df8e.parquet",
+      "sha256": "93a727304e31b516f1bd15e4063bb8870ae1069850a8bced49680f638c9254be"
+    },
+    "metricas": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/validacao_reprodutibilidade/metricas_validacao_726bc94eb0704c3296a920a2c717df8e.json",
+      "sha256": "bdb95922f250da4efb1506b2e26552ef570540862d655fe1a20f92f1706f7f2d"
+    },
+    "metricas_operacionais": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/validacao_reprodutibilidade/metricas_operacionais_726bc94eb0704c3296a920a2c717df8e.parquet",
+      "sha256": "0a635a294313324a09b7c0e2e0192d14638a58cdc78528a0fc850b6043f58c3b"
+    },
+    "configuracao": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/config/configuracao_experimento.json",
+      "sha256": "cf219280a3c79c9cb8e28ee19677c9184d69bccb59730be8e199b68768c2c7a2"
+    },
+    "checkpoint": {
+      "arquivo": "mlruns/artifacts/comparacao_final/726bc94eb0704c3296a920a2c717df8e/artifacts/checkpoint/estado_experimento.json",
+      "sha256": "5b070ea603143a91ee8d669e539f3bf74e653b94ecb01d65eb2f36be990f5ccf"
+    }
+  }
+}

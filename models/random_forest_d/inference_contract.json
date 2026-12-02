@@ -1,0 +1,48 @@
+{
+  "features": [
+    "region_id",
+    "aoi_type",
+    "lng",
+    "lat",
+    "janela_min",
+    "aceite_ate_inicio_janela_min",
+    "aceite_ate_fim_janela_min",
+    "hora_aceite",
+    "hora_inicio_janela",
+    "hora_fim_janela",
+    "courier_id"
+  ],
+  "input_fields": [
+    "region_id",
+    "aoi_type",
+    "courier_id",
+    "lng",
+    "lat",
+    "accept_time",
+    "time_window_start",
+    "time_window_end"
+  ],
+  "positive_class": 1,
+  "score_calibration": "not_evaluated",
+  "output_fields": [
+    "eligible",
+    "model_id",
+    "risk_score",
+    "reason"
+  ],
+  "eligibility_rule": "accept_time <= time_window_end",
+  "category_types": {
+    "region_id": "int",
+    "aoi_type": "int",
+    "courier_id": "int"
+  },
+  "hour_mode": "integer",
+  "start_sign": 1,
+  "end_sign": 1,
+  "allow_zero_window": true,
+  "timezone_policy": "local_naive",
+  "model_id": "m-4272a4f20ffa4b8c86d7acfc423f0ec2",
+  "run_id": "726bc94eb0704c3296a920a2c717df8e",
+  "decision_rationale": "Inferência individual sob demanda; decisão do operador; sem limiar obrigatório. Aprovado em 02/12/2026. Regras e limiares operacionais poderão integrar futuramente a base de conhecimento do RAG.",
+  "original_rules_reference": "01_aed_shanghai.ipynb; 02_etl_shanghai.ipynb; 03_ml_shanghai.ipynb; 06_otimizacao_rf_mlflow_shanghai.ipynb; LOGISTICS-07 — Planejamento aprovado."
+}

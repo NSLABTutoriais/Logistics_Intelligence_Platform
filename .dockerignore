@@ -1,0 +1,9 @@
+**
+!Dockerfile
+!.dockerignore
+!requirements-runtime.txt
+!src/
+!src/inferencia.py
+!src/api/
+!src/api/__init__.py
+!src/api/main.py

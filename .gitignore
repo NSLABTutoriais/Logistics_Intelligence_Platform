@@ -40,6 +40,3 @@ __pycache__/
 /models/random_forest_d/conda.yaml
 /models/random_forest_d/python_env.yaml
 /models/random_forest_d/requirements.txt
-
-# Guia local de arquiteturas ML/MLOps
-/docs/NSLAB_Guia_Arquiteturas_ML_MLOps.docx
